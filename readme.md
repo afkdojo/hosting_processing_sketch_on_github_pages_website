@@ -1,6 +1,6 @@
 # Processing Sketch on a Website
 
-[![Hits](https://hits.sh/github.com/vmsaif/hosting_processing_sketch_on_github_pages_website.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/hosting_processing_sketch_on_github_pages_website/)
+[![Hits](https://hits.sh/github.com/afkdojo/hosting_processing_sketch_on_github_pages_website.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/hosting_processing_sketch_on_github_pages_website/)
 
 This repository contains a Processing sketch that can be run in a web browser using GitHub Pages.
 
@@ -37,7 +37,7 @@ If you have a GitHub account already, you can skip to STEP 3.
 - Click the `Sign in to GitHub.com` button and enter your GitHub credentials to log in.
 - After logging in, you'll be prompted to set up your local Git configuration. Follow the prompts to set your name and email address.
 
-### STEP 3: Clone [**this**](https://github.com/vmsaif/hosting_processing_sketch_on_github_pages_website) repository to your computer by following any one of these options:
+### STEP 3: Clone [**this**](https://github.com/afkdojo/hosting_processing_sketch_on_github_pages_website) repository to your computer by following any one of these options:
 
 - Option 1: (If you have never used a terminal)
   - Click the green `Code` button on the right side of the repository's GitHub page.
@@ -47,7 +47,7 @@ If you have a GitHub account already, you can skip to STEP 3.
 - Option 2: (If You know how to use a terminal and git commands.)
   Open a terminal or command prompt on your computer and run the following command, 
 
-  `git clone https://github.com/vmsaif/hosting_processing_sketch_on_github`
+  `git clone https://github.com/afkdojo/hosting_processing_sketch_on_github_pages_website`
   
 ### STEP 4: Generating the HTML File.
 
@@ -133,7 +133,7 @@ If your sketch has these methods, try to use alternatives. Like ellipse() instea
 - import libraries.
 - audio.
 
-If you find more, Let me know by creating an issue [here](https://github.com/vmsaif/hosting_processing_sketch_on_github_pages_website/issues/new). I will then update this list.
+If you find more, Let me know by creating an issue [here](https://github.com/afkdojo/hosting_processing_sketch_on_github_pages_website/issues/new). I will then update this list.
 ## FAQ
 
 ### Q: How do I find the link to my Processing sketch?
